@@ -64,6 +64,7 @@ plugins:
       rootName: Accueil
   - source: "@quartz-community/footer" # liens en bas de page
     options:
+      message: "© Nael, architecte" # texte libre en bas de page
       links:
         GitHub: null # null = masqué
         Discord Community: null
