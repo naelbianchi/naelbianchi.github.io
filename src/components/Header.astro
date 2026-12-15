@@ -1,0 +1,52 @@
+---
+import { site, menu } from '../config';
+import { url } from '../lib/url';
+
+const actuel = Astro.url.pathname.replace(/\/$/, '');
+---
+
+<header class="conteneur">
+  <a href={url()} class="nom">
+    {site.nom}
+    <span class="discret">{site.metier}</span>
+  </a>
+  <nav>
+    {
+      menu.map((item) => (
+        <a href={url(item.lien)} aria-current={actuel === url(item.lien).replace(/\/$/, '') ? 'page' : undefined}>
+          {item.titre}
+        </a>
+      ))
+    }
+  </nav>
+</header>
+
+<style>
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-top: var(--espace);
+    padding-bottom: var(--espace);
+  }
+  .nom {
+    font-weight: 500;
+  }
+  .nom span {
+    margin-left: 0.5rem;
+    font-weight: 400;
+  }
+  nav {
+    display: flex;
+    gap: 1.5rem;
+  }
+  nav a {
+    color: var(--texte-discret);
+  }
+  nav a:hover,
+  nav a[aria-current='page'] {
+    color: var(--texte);
+  }
+</style>

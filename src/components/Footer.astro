@@ -1,0 +1,34 @@
+---
+import { site } from '../config';
+
+const annee = new Date().getFullYear();
+---
+
+<footer class="conteneur discret">
+  <span>© {annee} {site.nom}</span>
+  <span class="liens">
+    {site.email && <a href={`mailto:${site.email}`}>{site.email}</a>}
+    {site.liens.instagram && <a href={site.liens.instagram}>Instagram</a>}
+    {site.liens.linkedin && <a href={site.liens.linkedin}>LinkedIn</a>}
+  </span>
+</footer>
+
+<style>
+  footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-top: var(--espace);
+    padding-bottom: var(--espace);
+    border-top: 1px solid var(--ligne);
+    font-size: 0.875rem;
+  }
+  .liens {
+    display: flex;
+    gap: 1.5rem;
+  }
+  a:hover {
+    color: var(--texte);
+  }
+</style>

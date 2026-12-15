@@ -1,0 +1,22 @@
+---
+// Page d'accueil : la grille des projets.
+import Base from '../layouts/Base.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { getProjets } from '../lib/projets';
+
+const projets = await getProjets();
+---
+
+<Base>
+  <section class="grille">
+    {projets.map((projet) => <ProjectCard projet={projet} />)}
+  </section>
+</Base>
+
+<style>
+  .grille {
+    display: grid;
+    grid-template-columns: repeat(var(--grille-colonnes), 1fr);
+    gap: var(--grille-ecart);
+  }
+</style>
