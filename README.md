@@ -1,6 +1,6 @@
 # Portfolio
 
-Le site est en ligne ici : **https://amorok770.github.io**
+Le site est en ligne ici : **https://naelbianchi.github.io**
 
 Le principe : tu écris tes projets dans Obsidian, tu cliques sur "envoyer", et une à deux minutes plus tard le site est à jour. Obsidian sert juste à écrire, le site a son propre design.
 
@@ -25,8 +25,8 @@ Le principe : tu écris tes projets dans Obsidian, tu cliques sur "envoyer", et 
 
 1. Installe **Git** : https://git-scm.com/downloads (garde les options par défaut).
 2. Installe **GitHub Desktop** : https://desktop.github.com et connecte-toi avec ton compte GitHub.
-3. Dans GitHub Desktop : *File → Clone repository*, choisis `amorok770.github.io`, et comme emplacement (*Local path*) **le dossier de ton coffre Obsidian**.
-4. Une fois cloné, renomme le dossier `amorok770.github.io` en **`Portfolio`** dans ton explorateur de fichiers. (Dans GitHub Desktop, s'il le demande, indique le nouvel emplacement.)
+3. Dans GitHub Desktop : *File → Clone repository*, choisis `naelbianchi.github.io`, et comme emplacement (*Local path*) **le dossier de ton coffre Obsidian**.
+4. Une fois cloné, renomme le dossier `naelbianchi.github.io` en **`Portfolio`** dans ton explorateur de fichiers. (Dans GitHub Desktop, s'il le demande, indique le nouvel emplacement.)
 
 Tu dois maintenant voir un dossier `Portfolio` dans Obsidian, avec `projets`, `a-propos.md`, etc.
 
