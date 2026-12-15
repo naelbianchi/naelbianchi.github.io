@@ -1,0 +1,70 @@
+# ============================================================
+#  RÉGLAGES DU SITE (Quartz)
+#  Ce fichier ne contient que ce qui change par rapport aux
+#  réglages par défaut de Quartz. Pour remettre un réglage par
+#  défaut, il suffit de supprimer la ligne.
+#  Liste complète : https://quartz.jzhao.xyz/configuration
+# ============================================================
+extends: default
+
+configuration:
+  pageTitle: Nael, architecte # nom affiché en haut à gauche
+  locale: fr-FR
+  baseUrl: naelbianchi.github.io
+  analytics: null # pas de statistiques de visite
+  slugs:
+    stripDiacritics: true # adresses sans accents : /a-propos au lieu de /à-propos
+  # Ces dossiers / fichiers du dossier content ne seront jamais publiés
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+
+  theme:
+    typography:
+      header: Inter
+      body: Inter
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#ffffff" # fond
+        lightgray: "#e5e5e5" # bordures
+        gray: "#8a8a8a"
+        darkgray: "#3a3a3a" # texte
+        dark: "#1a1a1a" # titres
+        secondary: "#1a1a1a" # liens
+        tertiary: "#777777" # liens au survol
+        highlight: rgba(0, 0, 0, 0.04)
+        textHighlight: "#fff23688"
+      darkMode:
+        light: "#141414"
+        lightgray: "#333333"
+        gray: "#8a8a8a"
+        darkgray: "#d6d6d6"
+        dark: "#f2f2f2"
+        secondary: "#f2f2f2"
+        tertiary: "#aaaaaa"
+        highlight: rgba(255, 255, 255, 0.06)
+        textHighlight: "#b3aa0288"
+
+# Les blocs du site : mets "enabled: true" ou "false" pour les afficher ou non
+plugins:
+  - source: "@quartz-community/graph" # le graphe des liens entre notes
+    enabled: false
+  - source: "@quartz-community/backlinks" # "notes qui renvoient ici"
+    enabled: false
+  - source: "@quartz-community/note-properties" # bloc des propriétés de la note
+    enabled: false
+  - source: "@quartz-community/content-meta" # date et temps de lecture
+    enabled: false
+  - source: "@quartz-community/reader-mode"
+    enabled: false
+  - source: "@quartz-community/breadcrumbs" # fil d'Ariane en haut des pages
+    options:
+      rootName: Accueil
+  - source: "@quartz-community/footer" # liens en bas de page
+    options:
+      links:
+        GitHub: null # null = masqué
+        Discord Community: null
+        Instagram: https://instagram.com # remplace par ton lien

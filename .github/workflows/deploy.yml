@@ -1,4 +1,5 @@
 # Met le site en ligne automatiquement à chaque envoi sur GitHub.
+# Quartz n'est pas copié dans ce dépôt : l'action le télécharge à chaque fois.
 name: Mise en ligne
 
 on:
@@ -13,14 +14,18 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: withastro/action@v6
+        with:
+          fetch-depth: 0 # pour les dates de création et de modification
+      - uses: quartz-community/action@v1
+        with:
+          quartz-version: 5.5.0 # version figée pour éviter les surprises
 
   deploy:
     needs: build

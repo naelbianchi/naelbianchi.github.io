@@ -1,6 +1,3 @@
-node_modules/
-dist/
-.astro/
 .DS_Store
 # Fichiers internes d'Obsidian (réglages propres à chaque appareil)
 .obsidian/

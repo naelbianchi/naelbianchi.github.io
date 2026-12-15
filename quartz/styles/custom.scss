@@ -1,0 +1,9 @@
+// Tes styles perso (CSS) : ils s'appliquent par-dessus ceux de Quartz.
+// Les couleurs et polices se règlent plutôt dans quartz.config.yaml.
+
+// Images pleine largeur dans les notes
+article img {
+  width: 100%;
+  height: auto;
+  margin: 1.5rem 0;
+}
